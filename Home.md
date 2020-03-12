@@ -8,4 +8,4 @@ There is no user guide for Happa, it is supposed to be 'intuitive' to use. Howev
 
 ## Test Coverage Results
 
-Thu 12 Mar 2020: 80.41%
+Thu 12 Mar 2020: [80.41%](Test-Coverage-Results-Thu-12-Mar-2020)
