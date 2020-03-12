@@ -1,3 +1,11 @@
-**Test Coverage Results: **
+## What is this Wiki?
+
+This is Happa's wiki, a place us to keep some development related information.
+
+If you are looking for documentation about Giant Swarm, please visit: https://docs.giantswarm.io/
+
+There is no user guide for Happa, it is supposed to be 'intuitive' to use. However we might add an official user guide to the above docs page at some point in the future.
+
+## Test Coverage Results
 
 Thu 12 Mar 2020: 80.41%
