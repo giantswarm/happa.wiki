@@ -13,4 +13,5 @@ On performance and re-rendering: https://github.com/giantswarm/giantswarm/issues
 
 ## Test Coverage Results
 
-Thu 12 Mar 2020: [80.41%](Test-Coverage-Results-Thu-12-Mar-2020)
+- 12 Mar 2020: [80.41%](Test-Coverage-Results-Thu-12-Mar-2020)
+- 19 Feb 2021: [83.33%](Test-Coverage-Results-2021-02-19)
